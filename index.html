@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+      content="WatchMovie - zbuloni filma dhe shikoni trailerat në YouTube."
+      name="description"
+    />
+    <title>WatchMovie | Home</title>
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="index.html">
+        Watch
+        <span> Movie </span>
+      </a>
+      <button aria-label="Hap menynë" class="menu-toggle">☰</button>
+      <nav>
+        <a class="active" href="index.html">Home</a
+        ><a class="" href="action.html">Aksion</a
+        ><a class="" href="comedy.html">Komedi</a
+        ><a class="" href="animation.html">Animacion</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="login.html"> Login </a>
+        <a class="btn" href="register.html"> Register </a>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow"> Mirë se vini në WatchMovie </span>
+        <h1>
+          Filmi yt i radhës
+          <br />
+          është këtu.
+        </h1>
+        <p>
+          Zbulo filma nga zhanre të ndryshme, lexo përshkrimet dhe shiko
+          trailerin e preferuar direkt në YouTube.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn" href="#rekomandimet"> Eksploro filmat </a>
+          <a class="btn btn-outline" href="register.html"> Krijo llogari </a>
+        </div>
+      </div>
+    </section>
+    <main>
+      <div class="section-heading" id="rekomandimet">
+        <div>
+          <h2>Filmat e rekomanduar</h2>
+          <p>Lëviz nëpër përzgjedhjen tonë të filmave.</p>
+        </div>
+      </div>
+      <div class="slider">
+        <div class="slides">
+          <div class="slide slide-fast">
+            <div class="slide-content">
+              <span class="eyebrow"> Filmi i rekomanduar </span>
+              <h3>Fast &amp; Furious 7</h3>
+              <p>Shpejtësi, gara dhe aksion që të mbajnë në ekran.</p>
+              <a
+                class="btn"
+                href="https://www.youtube.com/watch?v=Skpu5HaVkOc"
+                rel="noopener"
+                target="_blank"
+              >
+                ▶ Shiko trailerin
+              </a>
+            </div>
+          </div>
+          <div class="slide slide-jumanji">
+            <div class="slide-content">
+              <span class="eyebrow"> Filmi i rekomanduar </span>
+              <h3>Jumanji: Welcome to the Jungle</h3>
+              <p>Një aventurë plot humor dhe surpriza.</p>
+              <a
+                class="btn"
+                href="https://www.youtube.com/watch?v=2QKg5SZ_35I"
+                rel="noopener"
+                target="_blank"
+              >
+                ▶ Shiko trailerin
+              </a>
+            </div>
+          </div>
+          <div class="slide slide-coco">
+            <div class="slide-content">
+              <span class="eyebrow"> Filmi i rekomanduar </span>
+              <h3>Coco</h3>
+              <p>Një histori e bukur për familjen, kujtimet dhe muzikën.</p>
+              <a
+                class="btn"
+                href="https://www.youtube.com/watch?v=xlnPHQ3TLX8"
+                rel="noopener"
+                target="_blank"
+              >
+                ▶ Shiko trailerin
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button aria-label="Filmi paraprak" data-prev="">‹</button>
+          <button aria-label="Filmi tjetër" data-next="">›</button>
+        </div>
+      </div>
+      <div class="category-strip">
+        <a class="chip" href="action.html"> Aksion </a>
+        <a class="chip" href="comedy.html"> Komedi </a>
+        <a class="chip" href="animation.html"> Animacion </a>
+      </div>
+    </main>
+    <footer>
+      <div>
+        <strong> WatchMovie </strong>
+        — Zbulo filmin tënd të radhës.
+      </div>
+      <div>© 2026 WatchMovie. Projekt HTML, CSS &amp; JavaScript.</div>
+    </footer>
+    <script defer="True" src="js/common.js"></script>
+    <script defer="True" src="js/slider.js"></script>
+  </body>
+</html>
