@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>WatchMovie | Register</title>
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="index.html">
+        Watch
+        <span> Movie </span>
+      </a>
+      <button aria-label="Hap menynë" class="menu-toggle">☰</button>
+      <nav>
+        <a class="" href="index.html">Home</a>
+        <a class="" href="action.html">Aksion</a>
+        <a class="" href="comedy.html">Komedi</a>
+        <a class="" href="animation.html">Animacion</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="login.html"> Login </a>
+        <a class="btn" href="register.html"> Register </a>
+      </div>
+    </header>
+    <main class="auth-wrap">
+      <section class="auth-card">
+        <span class="eyebrow"> Bëhu pjesë e WatchMovie </span>
+        <h1>Krijo llogari</h1>
+        <p>Plotëso të dhënat për t'u regjistruar.</p>
+        <form id="register-form">
+          <div class="field">
+            <label for="fullname"> Emri dhe mbiemri </label>
+            <input
+              id="fullname"
+              name="fullname"
+              placeholder="Emri juaj"
+              required=""
+              type="text"
+            />
+          </div>
+          <div class="field">
+            <label for="email"> Email </label>
+            <input
+              id="email"
+              name="email"
+              placeholder="shembull@email.com"
+              required=""
+              type="email"
+            />
+          </div>
+          <div class="field">
+            <label for="password"> Fjalëkalimi </label>
+            <div class="password-wrap">
+              <input
+                id="password"
+                name="password"
+                placeholder="Së paku 6 karaktere"
+                required=""
+                type="password"
+              />
+              <button data-toggle-password="password" type="button">
+                Show
+              </button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="confirmPassword"> Përsërit fjalëkalimin </label>
+            <div class="password-wrap">
+              <input
+                id="confirmPassword"
+                name="confirmPassword"
+                placeholder="Përsërit fjalëkalimin"
+                required=""
+                type="password"
+              />
+              <button data-toggle-password="confirmPassword" type="button">
+                Show
+              </button>
+            </div>
+          </div>
+          <div class="field terms-field">
+            <label class="terms-label" for="terms">
+              <input
+                class="terms-checkbox"
+                id="terms"
+                name="terms"
+                type="checkbox"
+                required=""
+              />
+              <span>Pranoj kushtet e përdorimit.</span>
+            </label>
+          </div>
+          <button class="btn" type="submit">Register</button>
+          <div class="form-message" role="status"></div>
+        </form>
+        <div class="auth-foot">
+          Ke tashmë llogari?
+          <a href="login.html"> Kyçu </a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <strong> WatchMovie </strong>
+        — Zbulo filmin tënd të radhës.
+      </div>
+      <div>© 2026 WatchMovie. Projekt edukativ HTML, CSS &amp; JavaScript.</div>
+    </footer>
+    <script defer="True" src="js/common.js"></script>
+    <script defer="True" src="js/forms.js"></script>
+  </body>
+</html>
