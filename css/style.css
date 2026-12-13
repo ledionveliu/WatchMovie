@@ -360,3 +360,155 @@ main {
     padding: 26px 22px;
   }
 }
+
+header {
+  min-height: 76px;
+  padding: 12px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #090b12;
+  border-bottom: 1px solid #292d38;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+.logo span {
+  color: #e50914;
+}
+nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+nav a {
+  color: #c5cad5;
+}
+nav a:hover,
+nav a.active {
+  color: #ffffff;
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  color: white;
+  font-size: 25px;
+}
+.btn {
+  display: inline-block;
+  padding: 11px 17px;
+  border: 1px solid #e50914;
+  border-radius: 8px;
+  background: #e50914;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #c9000b;
+}
+.btn-outline {
+  border-color: #555d6d;
+  background: transparent;
+}
+.btn-outline:hover {
+  background: #222938;
+}
+.category-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 22px 0 35px;
+}
+.chip {
+  padding: 9px 15px;
+  border: 1px solid #292d38;
+  border-radius: 25px;
+  color: #c8ceda;
+}
+.chip:hover,
+.chip.active {
+  border-color: #e50914;
+  background: #e50914;
+  color: white;
+}
+.page-title {
+  padding: 48px 7% 35px;
+  border-bottom: 1px solid #292d38;
+  background: linear-gradient(to right, #101521, #17111b);
+}
+.page-title h1 {
+  margin: 8px 0;
+  font-size: 56px;
+}
+.page-title p {
+  max-width: 650px;
+  color: #a6adbd;
+  line-height: 1.7;
+}
+footer {
+  padding: 28px 7%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 15px;
+  border-top: 1px solid #292d38;
+  color: #a6adbd;
+  font-size: 13px;
+}
+footer strong {
+  color: white;
+}
+@media (max-width: 900px) {
+  header {
+    padding-right: 5%;
+    padding-left: 5%;
+  }
+  .page-title {
+    padding-right: 5%;
+    padding-left: 5%;
+  }
+}
+@media (max-width: 650px) {
+  header {
+    min-height: 68px;
+  }
+  .menu-toggle {
+    display: block;
+  }
+  nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    right: 0;
+    left: 0;
+    padding: 20px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #101521;
+  }
+  nav.open {
+    display: flex;
+  }
+  .nav-actions .btn {
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+  .logo {
+    font-size: 22px;
+  }
+  .page-title h1 {
+    font-size: 42px;
+  }
+}
