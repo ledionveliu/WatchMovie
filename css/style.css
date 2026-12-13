@@ -1,0 +1,362 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #090b12;
+  color: #f5f6fa;
+  font-family: Arial, sans-serif;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+main {
+  padding: 42px 7% 80px;
+}
+.section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 8px 0 22px;
+}
+.section-heading h2 {
+  margin: 0;
+  font-size: 29px;
+}
+.section-heading p {
+  margin: 5px 0 0;
+  color: #a6adbd;
+}
+.hero {
+  min-height: 560px;
+  padding: 55px 7%;
+  display: flex;
+  align-items: center;
+  background-image:
+    linear-gradient(to right, #090b12, rgba(9, 11, 18, 0.75)),
+    url("../images/cinema-hero.webp");
+  background-position: center;
+  background-size: cover;
+}
+.hero-content {
+  max-width: 620px;
+}
+.eyebrow {
+  color: #ff6871;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.hero h1 {
+  margin: 15px 0;
+  font-size: 64px;
+  line-height: 1.05;
+}
+.hero p {
+  max-width: 530px;
+  color: #c2c7d1;
+  line-height: 1.8;
+}
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+.movie-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 22px;
+}
+.movie-card {
+  width: calc(33.333% - 15px);
+  overflow: hidden;
+  border: 1px solid #292d38;
+  border-radius: 13px;
+  background: #121622;
+}
+.poster {
+  height: 390px;
+  position: relative;
+  overflow: hidden;
+  background: #171c29;
+}
+.poster img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.poster:after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 45%;
+  background: linear-gradient(transparent, rgba(5, 7, 12, 0.95));
+}
+.poster-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 1;
+  padding: 5px 9px;
+  border-radius: 5px;
+  background: #e50914;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.poster h3 {
+  position: absolute;
+  right: 20px;
+  bottom: 18px;
+  left: 20px;
+  z-index: 1;
+  margin: 0;
+  font-size: 22px;
+}
+.card-info {
+  padding: 17px;
+}
+.meta {
+  margin-bottom: 9px;
+  color: #ffbf5b;
+  font-size: 13px;
+}
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+.rating-star {
+  color: #ffc247;
+}
+.rating small {
+  color: #9da6b7;
+  font-weight: normal;
+}
+.card-info p {
+  min-height: 44px;
+  margin: 0 0 16px;
+  color: #a6adbd;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.card-actions .btn {
+  padding: 9px 12px;
+  font-size: 13px;
+}
+.slider {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #292d38;
+  border-radius: 15px;
+  background: #121622;
+}
+.slides {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+.slide {
+  min-width: 100%;
+  min-height: 260px;
+  padding: 38px;
+  display: flex;
+  align-items: center;
+  background-position: center;
+  background-size: cover;
+}
+.slide-fast {
+  background-image:
+    linear-gradient(to right, rgba(16, 21, 33, 0.95), rgba(16, 21, 33, 0.25)),
+    url("../images/fast-furious-7.jpg");
+}
+.slide-jumanji {
+  background-image:
+    linear-gradient(to right, rgba(16, 21, 33, 0.95), rgba(16, 21, 33, 0.25)),
+    url("../images/jumanji.webp");
+}
+.slide-coco {
+  background-image:
+    linear-gradient(to right, rgba(16, 21, 33, 0.95), rgba(16, 21, 33, 0.25)),
+    url("../images/coco.jpg");
+}
+.slide-content {
+  max-width: 480px;
+}
+.slide h3 {
+  margin: 0 0 8px;
+  font-size: 32px;
+}
+.slide p {
+  color: #c4cad6;
+  line-height: 1.6;
+}
+.slider-controls {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  gap: 8px;
+}
+.slider-controls button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #777;
+  border-radius: 50%;
+  background: #101521;
+  color: white;
+  cursor: pointer;
+}
+.auth-wrap {
+  min-height: 650px;
+  padding: 45px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #10131e;
+}
+.auth-card {
+  width: 100%;
+  max-width: 470px;
+  padding: 34px;
+  border: 1px solid #292d38;
+  border-radius: 16px;
+  background: #121622;
+}
+.auth-card h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+}
+.auth-card > p {
+  margin: 0 0 25px;
+  color: #a6adbd;
+  line-height: 1.5;
+}
+.field {
+  margin-bottom: 17px;
+}
+.field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #dce0e9;
+  font-size: 14px;
+}
+.field input,
+.field select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #343c4d;
+  border-radius: 8px;
+  background: #0c101a;
+  color: white;
+}
+.password-wrap {
+  display: flex;
+}
+.password-wrap input {
+  border-radius: 8px 0 0 8px;
+}
+.password-wrap button {
+  padding: 0 12px;
+  border: 1px solid #343c4d;
+  border-left: 0;
+  border-radius: 0 8px 8px 0;
+  background: #222938;
+  color: white;
+  cursor: pointer;
+}
+.terms-field .terms-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  cursor: pointer;
+}
+.terms-field .terms-checkbox {
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  accent-color: #e50914;
+}
+.auth-card .btn {
+  width: 100%;
+  margin-top: 5px;
+}
+.auth-foot {
+  margin-top: 20px;
+  color: #a6adbd;
+  font-size: 14px;
+  text-align: center;
+}
+.auth-foot a {
+  color: #ff737b;
+  font-weight: bold;
+}
+.form-message {
+  min-height: 18px;
+  margin-top: 13px;
+  color: #ff9298;
+  font-size: 14px;
+}
+.success-message {
+  color: #7ee0a1;
+}
+@media (max-width: 900px) {
+  .movie-card {
+    width: calc(50% - 11px);
+  }
+  .hero,
+  main {
+    padding-right: 5%;
+    padding-left: 5%;
+  }
+}
+@media (max-width: 650px) {
+  .movie-card {
+    width: 100%;
+  }
+  .poster {
+    height: 420px;
+  }
+  .hero {
+    min-height: 480px;
+    padding: 42px 5%;
+  }
+  .hero h1 {
+    font-size: 45px;
+  }
+  .slide {
+    min-height: 290px;
+    padding: 25px;
+  }
+  .section-heading h2 {
+    font-size: 24px;
+  }
+  .auth-card {
+    padding: 26px 22px;
+  }
+}
