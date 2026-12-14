@@ -14,6 +14,28 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  if (loginForm !== null) {
+    var loginPassword = document.getElementById("password");
+    var loginMessage = loginForm.querySelector(".form-message");
+    kontrolloFjalekalimin(loginPassword, loginMessage);
+    loginForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var email = document.getElementById("email").value;
+      var password = loginPassword.value;
+      loginMessage.className = "form-message";
+      if (email === "" || password === "") {
+        loginMessage.textContent = "Ju lutemi plotësoni të gjitha fushat.";
+      } else if (password.length < 6) {
+        loginMessage.textContent =
+          "Fjalëkalimi duhet të ketë së paku 6 karaktere.";
+      } else {
+        loginMessage.textContent =
+          "Formulari u plotësua me sukses! Ky është demonstrim front-end.";
+        loginMessage.className = "form-message success-message";
+      }
+    });
+  }
+
   if (registerForm !== null) {
     var registerPassword = document.getElementById("password");
     var confirmation = document.getElementById("confirmPassword");
